@@ -6,25 +6,25 @@ cask "agent-manager" do
     end
   end
 
-  version "0.50.0"
+  version "0.51.0"
 
   on_macos do
     on_arm do
-      sha256 "2d5248133d84e8b761e4af7fefe5b52f85d6697c5d1553e84312c6b1ee06d1f5"
+      sha256 "f126ba378c93c38902e81aa9b0334113880d61449057b692c0f72a494edf3010"
       url "https://github.com/wainmann/agent-manager/releases/download/v#{version}/agent-manager_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "025e829912ff7574abee81f953218ae9d4f054097d76dcfcf310c71daef66c64"
+      sha256 "9ea5867aa439fe981d76a251cbf38b6a96f8b84be2d8fe92a5f3b49261de6d3c"
       url "https://github.com/wainmann/agent-manager/releases/download/v#{version}/agent-manager_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "0134b23e9e3bed041824058c05601fb4c58c6a3198a05e28c228004d743c5949"
+      sha256 "8ecd78039e82313f465fd5327604516ef4a84b571286f510e3938c05498b7143"
       url "https://github.com/wainmann/agent-manager/releases/download/v#{version}/agent-manager_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c9632d4448ef8f55c91942cc100f4efde88d4fd70956d7c7d3fddc2fe2c9e98d"
+      sha256 "2f774bc3a0abeaefea8ae9114d887da030b441dacb6d5a3ae8e03a009f625018"
       url "https://github.com/wainmann/agent-manager/releases/download/v#{version}/agent-manager_#{version}_linux_amd64.tar.gz"
     end
   end
